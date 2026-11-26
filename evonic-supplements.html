@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Evonic Supplements | Fuel Your Potential</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Instrument+Sans:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#000;--text:#fff;--muted:#a9a9a9;--green:#00ff66;--line:#242424;--panel:#0d0d0d;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:"Big Shoulders Display","Arial Narrow",Impact,sans-serif;margin:0;line-height:.95;letter-spacing:.01em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+.wrap{max-width:960px;margin:0 auto;padding:0 22px}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)}
+.logo{font-family:"Big Shoulders Display","Arial Narrow",Impact,sans-serif;font-weight:900;font-size:26px;text-decoration:none;letter-spacing:.04em}
+.logo span{color:var(--green)}
+nav a{margin-left:20px;text-decoration:none;color:var(--muted);font-size:15px}
+nav a:hover{color:var(--green)}
+.hero{padding:72px 0 64px}
+.hero h1{font-weight:900;font-size:clamp(64px,19vw,168px);text-transform:uppercase}
+.hero h1 em{font-style:normal;color:var(--green);display:block}
+.hero p{max-width:34em;color:var(--muted);font-size:19px;margin:28px 0 32px}
+.btn{display:inline-block;background:var(--green);color:#000;font-weight:600;text-decoration:none;padding:15px 28px;border-radius:999px;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+section{padding:56px 0;border-top:1px solid var(--line)}
+section h2{font-size:clamp(38px,9vw,64px);font-weight:900;text-transform:uppercase;margin-bottom:12px}
+.lead{color:var(--muted);max-width:36em;margin:0 0 32px}
+.brands{display:grid;gap:16px}
+.brand{display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:26px;transition:border-color .2s}
+.brand:hover{border-color:var(--green)}
+.brand h3{font-size:44px;font-weight:900;margin-bottom:10px}
+.brand p{color:var(--muted);margin:0 0 22px;flex:1}
+.brand a{color:var(--green);font-weight:600;text-decoration:none;border-bottom:2px solid var(--green);align-self:flex-start;padding-bottom:2px}
+.steps{display:grid;gap:22px;margin:0;padding:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;padding-left:54px;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:0;top:-4px;font-family:"Big Shoulders Display",Impact,sans-serif;font-weight:900;font-size:40px;color:var(--green)}
+.steps strong{display:block}
+.steps span{color:var(--muted)}
+.notice{background:var(--panel);border-left:4px solid var(--green);padding:20px 22px;border-radius:0 10px 10px 0;color:var(--muted)}
+.notice strong{color:var(--text)}
+footer{border-top:1px solid var(--line);padding:32px 0 40px;color:var(--muted);font-size:14px}
+footer p{margin:0 0 10px}
+@media(min-width:700px){.brands{grid-template-columns:repeat(3,1fr)}.steps{grid-template-columns:repeat(3,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.brand{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="logo" href="#top">EVONIC<span>.</span></a>
+    <nav aria-label="Main"><a href="#brands">Brands</a><a href="#how">How it works</a><a href="#disclosure">Disclosure</a></nav>
+  </header>
+
+  <main id="top">
+    <div class="hero">
+      <h1>Fuel your <em>potential.</em></h1>
+      <p>Evonic Supplements points you to trusted UK sports nutrition brands. Browse the brands, then shop on their own websites.</p>
+      <a class="btn" href="#brands">Explore the brands</a>
+    </div>
+
+    <section id="brands">
+      <h2>Our brands</h2>
+      <p class="lead">Tap a brand to visit its official UK website. You buy directly from them.</p>
+      <div class="brands">
+        <!-- REPLACE each href below with your own affiliate link from the brand's affiliate programme -->
+        <article class="brand">
+          <h3>Myprotein</h3>
+          <p>Sports nutrition and supplements, including protein, creatine and vitamins.</p>
+          <a href="https://www.myprotein.com" target="_blank" rel="sponsored noopener noreferrer">Shop at Myprotein</a>
+        </article>
+        <article class="brand">
+          <h3>Bulk</h3>
+          <p>A UK sports nutrition brand offering protein, creatine and pre-workout.</p>
+          <a href="https://www.bulk.com" target="_blank" rel="sponsored noopener noreferrer">Shop at Bulk</a>
+        </article>
+        <article class="brand">
+          <h3>Applied Nutrition</h3>
+          <p>A UK performance nutrition brand offering protein, creatine and pre-workout.</p>
+          <a href="https://www.appliednutrition.uk" target="_blank" rel="sponsored noopener noreferrer">Shop at Applied Nutrition</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>How it works</h2>
+      <ol class="steps">
+        <li><strong>Pick a brand</strong><span>Choose from the brands above.</span></li>
+        <li><strong>Visit their website</strong><span>You go straight to the brand’s own UK store.</span></li>
+        <li><strong>Buy from them</strong><span>Prices, stock, checkout and delivery are handled by the brand.</span></li>
+      </ol>
+    </section>
+
+    <section id="disclosure">
+      <div class="notice">
+        <strong>Affiliate disclosure.</strong> Evonic Supplements is an affiliate website. If you click a link and make a purchase, we may earn a commission at no extra cost to you. We don’t sell products or take payments on this site.
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Evonic Supplements. All rights reserved.</p>
+    <p>Brand names belong to their owners. Evonic Supplements is not owned by or part of Myprotein, Bulk or Applied Nutrition. Supplements are not a substitute for a varied diet. Speak to a health professional if you have a medical condition.</p>
+  </footer>
+</div>
+</body>
+</html>
